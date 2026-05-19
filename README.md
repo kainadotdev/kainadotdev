@@ -41,7 +41,7 @@ Sou estudante de Mecânica no IFRN e tenho interesse em backend, inteligência a
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
-<a href="https://discord.com" target="_blank">
+<a href="https://discord.com/users/1135219919156432917" target="_blank">
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
 </a>
 
