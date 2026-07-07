@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Kainã%20Souza&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=.&descAlignY=60&descSize=18&descColor=a78bfa" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Kaina%20Dev&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=.&descAlignY=60&descSize=18&descColor=a78bfa" />
 
 <!-- Typing Animation -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1E3A8A&center=true&vCenter=true&random=false&width=600&lines=Python+Developer;Games+%7C+AI+%7C+Security;IFRN+CNAT+%F0%9F%8E%93;Gamer+%2F+Dev+%F0%9F%8E%AE">
